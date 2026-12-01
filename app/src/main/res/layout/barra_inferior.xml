@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/branco"
+    android:orientation="vertical">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/preto" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+        <LinearLayout android:id="@+id/aba_inicio" style="@style/Aba">
+            <ImageView style="@style/AbaIcone" android:src="@drawable/ic_inicio" app:tint="@color/cor_aba" />
+            <TextView style="@style/AbaTexto" android:text="Início" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/aba_tarefas" style="@style/Aba">
+            <ImageView style="@style/AbaIcone" android:src="@drawable/ic_tarefas" app:tint="@color/cor_aba" />
+            <TextView style="@style/AbaTexto" android:text="Tarefas" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/aba_calendario" style="@style/Aba">
+            <ImageView style="@style/AbaIcone" android:src="@drawable/ic_calendario" app:tint="@color/cor_aba" />
+            <TextView style="@style/AbaTexto" android:text="Calendário" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/aba_desempenho" style="@style/Aba">
+            <ImageView style="@style/AbaIcone" android:src="@drawable/ic_desempenho" app:tint="@color/cor_aba" />
+            <TextView style="@style/AbaTexto" android:text="Desempenho" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

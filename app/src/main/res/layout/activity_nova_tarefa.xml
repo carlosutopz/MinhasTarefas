@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/branco"
+    android:clipToPadding="false"
+    tools:context=".telas.NovaTarefaActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="24dp">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp">
+            <ImageButton
+                android:id="@+id/btnVoltar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="start|center_vertical"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Voltar"
+                android:src="@drawable/ic_voltar" />
+            <TextView
+                android:id="@+id/txtTituloTela"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Nova tarefa"
+                android:textColor="@color/preto"
+                android:textSize="20sp" />
+        </FrameLayout>
+        <TextView style="@style/Rotulo" android:text="Título" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutTitulo"
+            style="@style/Campo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/campoTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapSentences"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Rotulo" android:text="Descrição" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Campo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/campoDescricao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="4" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Rotulo" android:text="Data de vencimento" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutData"
+            style="@style/Campo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:startIconDrawable="@drawable/ic_calendario">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/campoData"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="DD/MM/AAAA"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Rotulo" android:text="Categoria" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutCategoria"
+            style="@style/Campo.Menu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                android:id="@+id/campoCategoria"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Selecione"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView style="@style/Rotulo" android:text="Prioridade" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/prioAlta"
+                style="@style/Pilula"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="Alta" />
+            <TextView
+                android:id="@+id/prioMedia"
+                style="@style/Pilula"
+                android:layout_width="0dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:text="Média" />
+            <TextView
+                android:id="@+id/prioBaixa"
+                style="@style/Pilula"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="Baixa" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/txtErroPrioridade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:text="Escolha a prioridade"
+            android:textColor="@color/vermelho"
+            android:textSize="12sp"
+            android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSalvar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="28dp"
+            android:text="Salvar"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            app:backgroundTint="@color/preto"
+            app:cornerRadius="10dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExcluir"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:text="Excluir tarefa"
+            android:textColor="@color/vermelho"
+            android:visibility="gone"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/preto" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

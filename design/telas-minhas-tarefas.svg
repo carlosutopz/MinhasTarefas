@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800">
+<g id="1. Dashboard - Início">
+<rect id="fundo" x="0" y="0" width="360" height="800" rx="28" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="20" y="62" font-family="Inter, Roboto, Arial, sans-serif" font-size="24" font-weight="500" fill="#111111" text-anchor="start">Olá, Gustavo!</text>
+<g id="icone perfil" transform="translate(306,38) scale(1.4166666666666667)"><path d="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM12,5c1.66,0 3,1.34 3,3s-1.34,3 -3,3 -3,-1.34 -3,-3 1.34,-3 3,-3zM12,19.2c-2.5,0 -4.71,-1.28 -6,-3.22 0.03,-1.99 4,-3.08 6,-3.08 1.99,0 5.97,1.09 6,3.08 -1.29,1.94 -3.5,3.22 -6,3.22z" fill="#111111"/></g>
+<g id="Card Tarefas do dia">
+<rect x="20" y="92" width="320" height="88" rx="12" fill="none" stroke="#111111" stroke-width="1.5"/>
+<text x="36" y="124" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Tarefas do dia</text>
+<text x="324" y="124" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="end">1 / 5</text>
+<rect x="36" y="148" width="288" height="8" rx="4" fill="#E6E6E6"/>
+<rect x="36" y="148" width="58" height="8" rx="4" fill="#111111"/>
+</g>
+<text x="20" y="214" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" font-weight="600" fill="#111111" text-anchor="start">Tarefas pendentes</text>
+<g id="Linha Estudar matemática">
+<rect x="24" y="236" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="56" y="250" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Estudar matemática</text>
+<g id="seta" transform="translate(312,233) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+</g>
+<g id="Linha Ler 30 min">
+<rect x="24" y="280" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="56" y="294" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Ler 30 min</text>
+<g id="seta" transform="translate(312,277) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+</g>
+<g id="Linha Treinar">
+<rect x="24" y="324" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="56" y="338" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Treinar</text>
+<g id="seta" transform="translate(312,321) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+</g>
+<g id="Linha Organizar o quarto">
+<rect x="24" y="368" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="56" y="382" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Organizar o quarto</text>
+<g id="seta" transform="translate(312,365) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+</g>
+<line x1="20" y1="418" x2="340" y2="418" stroke="#E6E6E6" stroke-width="1"/>
+<text x="20" y="450" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" font-weight="600" fill="#111111" text-anchor="start">Próximas tarefas</text>
+<g id="relogio" transform="translate(20,470) scale(0.9166666666666666)"><path d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#111111"/></g>
+<text x="56" y="486" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Estudar matemática</text>
+<text x="340" y="486" font-family="Inter, Roboto, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="end">16/04</text>
+<g id="relogio" transform="translate(20,514) scale(0.9166666666666666)"><path d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#111111"/></g>
+<text x="56" y="530" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Ler 30 min</text>
+<text x="340" y="530" font-family="Inter, Roboto, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="end">16/04</text>
+<g id="relogio" transform="translate(20,558) scale(0.9166666666666666)"><path d="M11.99,2C6.47,2 2,6.48 2,12s4.47,10 9.99,10C17.52,22 22,17.52 22,12S17.52,2 11.99,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z" fill="#111111"/></g>
+<text x="56" y="574" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Treinar</text>
+<text x="340" y="574" font-family="Inter, Roboto, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" text-anchor="end">16/04</text>
+<g id="Botão +">
+<circle cx="308" cy="690" r="28" fill="#111111"/>
+<g id="mais" transform="translate(296,678) scale(1.0)"><path d="M19,13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" fill="#FFFFFF"/></g>
+</g>
+<g id="Barra inferior">
+<line x1="0" y1="736" x2="360" y2="736" stroke="#111111" stroke-width="1"/>
+<g id="icone Início" transform="translate(33,748) scale(1.0)"><path d="M10,20v-6h4v6h5v-8h3L12,3 2,12h3v8z" fill="#111111"/></g>
+<text x="45" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111111" text-anchor="middle">Início</text>
+<g id="icone Tarefas" transform="translate(123,748) scale(1.0)"><path d="M3,13h2v-2H3v2zM3,17h2v-2H3v2zM3,9h2V7H3v2zM7,13h14v-2H7v2zM7,17h14v-2H7v2zM7,7v2h14V7H7z" fill="#8A8A8A"/></g>
+<text x="135" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Tarefas</text>
+<g id="icone Calendário" transform="translate(213,748) scale(1.0)"><path d="M9,11H7v2h2v-2zM13,11h-2v2h2v-2zM17,11h-2v2h2v-2zM19,4h-1V2h-2v2H8V2H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,20c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V6c0,-1.1 -0.9,-2 -2,-2zM19,20H5V9h14v11z" fill="#8A8A8A"/></g>
+<text x="225" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Calendário</text>
+<g id="icone Desempenho" transform="translate(303,748) scale(1.0)"><path d="M3.5,18.49l6,-6.01 4,4L22,6.92l-1.41,-1.41 -7.09,7.97 -4,-4L2,16.99z" fill="#8A8A8A"/></g>
+<text x="315" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Desempenho</text>
+</g>
+</g>
+<g id="2. Minhas tarefas">
+<rect id="fundo" x="440" y="0" width="360" height="800" rx="28" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="460" y="62" font-family="Inter, Roboto, Arial, sans-serif" font-size="24" font-weight="500" fill="#111111" text-anchor="start">Tarefas</text>
+<g id="lupa" transform="translate(756,42) scale(1.0)"><path d="M15.5,14h-0.79l-0.28,-0.27C15.41,12.59 16,11.11 16,9.5 16,5.91 13.09,3 9.5,3S3,5.91 3,9.5 5.91,16 9.5,16c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l5,4.99L20.49,19l-4.99,-5zM9.5,14C7.01,14 5,11.99 5,9.5S7.01,5 9.5,5 14,7.01 14,9.5 11.99,14 9.5,14z" fill="#111111"/></g>
+<g id="Filtros">
+<rect x="460" y="88" width="70" height="36" rx="8" fill="#111111" stroke="#111111" stroke-width="1.5"/>
+<text x="495.0" y="111" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Todas</text>
+<rect x="540" y="88" width="100" height="36" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="590.0" y="111" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="400" fill="#111111" text-anchor="middle">Pendentes</text>
+<rect x="650" y="88" width="110" height="36" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="705.0" y="111" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="400" fill="#111111" text-anchor="middle">Concluídas</text>
+</g>
+<g id="Item Estudar matemática">
+<rect x="464" y="152" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="496" y="166" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Estudar matemática</text>
+<rect x="496" y="178" width="40" height="20" rx="4" fill="none" stroke="#8A8A8A" stroke-width="1"/>
+<text x="516.0" y="192" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="middle">Alta</text>
+<g id="seta" transform="translate(752,162) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+<line x1="460" y1="214" x2="780" y2="214" stroke="#E6E6E6" stroke-width="1"/>
+</g>
+<g id="Item Ler 30 min">
+<rect x="464" y="228" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="496" y="242" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Ler 30 min</text>
+<rect x="496" y="254" width="47" height="20" rx="4" fill="none" stroke="#8A8A8A" stroke-width="1"/>
+<text x="519.5" y="268" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="middle">Média</text>
+<g id="seta" transform="translate(752,238) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+<line x1="460" y1="290" x2="780" y2="290" stroke="#E6E6E6" stroke-width="1"/>
+</g>
+<g id="Item Treinar">
+<rect x="464" y="304" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="496" y="318" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Treinar</text>
+<rect x="496" y="330" width="40" height="20" rx="4" fill="none" stroke="#8A8A8A" stroke-width="1"/>
+<text x="516.0" y="344" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="middle">Alta</text>
+<g id="seta" transform="translate(752,314) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+<line x1="460" y1="366" x2="780" y2="366" stroke="#E6E6E6" stroke-width="1"/>
+</g>
+<g id="Item Organizar o quarto">
+<rect x="464" y="380" width="18" height="18" rx="3" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="496" y="394" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#111111" text-anchor="start">Organizar o quarto</text>
+<rect x="496" y="406" width="47" height="20" rx="4" fill="none" stroke="#8A8A8A" stroke-width="1"/>
+<text x="519.5" y="420" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="middle">Baixa</text>
+<g id="seta" transform="translate(752,390) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+<line x1="460" y1="442" x2="780" y2="442" stroke="#E6E6E6" stroke-width="1"/>
+</g>
+<g id="Item Trabalhar no projeto">
+<rect x="464" y="456" width="18" height="18" rx="3" fill="#111111" stroke="#111111" stroke-width="1.5"/>
+<path d="M468,465 l3.5,3.5 l6.5,-7" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<text x="496" y="470" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#8A8A8A" text-anchor="start" text-decoration="line-through">Trabalhar no projeto</text>
+<rect x="496" y="482" width="47" height="20" rx="4" fill="none" stroke="#8A8A8A" stroke-width="1"/>
+<text x="519.5" y="496" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#111111" text-anchor="middle">Média</text>
+<g id="seta" transform="translate(752,466) scale(1.0)"><path d="M8.59,16.59L13.17,12 8.59,7.41 10,6l6,6 -6,6z" fill="#111111"/></g>
+<line x1="460" y1="518" x2="780" y2="518" stroke="#E6E6E6" stroke-width="1"/>
+</g>
+<g id="Barra inferior">
+<line x1="440" y1="736" x2="800" y2="736" stroke="#111111" stroke-width="1"/>
+<g id="icone Início" transform="translate(473,748) scale(1.0)"><path d="M10,20v-6h4v6h5v-8h3L12,3 2,12h3v8z" fill="#8A8A8A"/></g>
+<text x="485" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Início</text>
+<g id="icone Tarefas" transform="translate(563,748) scale(1.0)"><path d="M3,13h2v-2H3v2zM3,17h2v-2H3v2zM3,9h2V7H3v2zM7,13h14v-2H7v2zM7,17h14v-2H7v2zM7,7v2h14V7H7z" fill="#111111"/></g>
+<text x="575" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#111111" text-anchor="middle">Tarefas</text>
+<g id="icone Calendário" transform="translate(653,748) scale(1.0)"><path d="M9,11H7v2h2v-2zM13,11h-2v2h2v-2zM17,11h-2v2h2v-2zM19,4h-1V2h-2v2H8V2H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,20c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V6c0,-1.1 -0.9,-2 -2,-2zM19,20H5V9h14v11z" fill="#8A8A8A"/></g>
+<text x="665" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Calendário</text>
+<g id="icone Desempenho" transform="translate(743,748) scale(1.0)"><path d="M3.5,18.49l6,-6.01 4,4L22,6.92l-1.41,-1.41 -7.09,7.97 -4,-4L2,16.99z" fill="#8A8A8A"/></g>
+<text x="755" y="786" font-family="Inter, Roboto, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8A8A" text-anchor="middle">Desempenho</text>
+</g>
+</g>
+<g id="3. Nova tarefa">
+<rect id="fundo" x="880" y="0" width="360" height="800" rx="28" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<g id="voltar" transform="translate(900,40) scale(1.0)"><path d="M20,11H7.83l5.59,-5.59L12,4l-8,8 8,8 1.41,-1.41L7.83,13H20v-2z" fill="#111111"/></g>
+<text x="1060.0" y="58" font-family="Inter, Roboto, Arial, sans-serif" font-size="20" font-weight="500" fill="#111111" text-anchor="middle">Nova tarefa</text>
+<g id="Campo Título">
+<text x="900" y="110" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="start">Título</text>
+<rect x="900" y="120" width="320" height="48" rx="10" fill="none" stroke="#111111" stroke-width="1.5"/>
+</g>
+<g id="Campo Descrição">
+<text x="900" y="194" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="start">Descrição</text>
+<rect x="900" y="204" width="320" height="100" rx="10" fill="none" stroke="#111111" stroke-width="1.5"/>
+</g>
+<g id="Campo Data de vencimento">
+<text x="900" y="330" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="start">Data de vencimento</text>
+<rect x="900" y="340" width="320" height="48" rx="10" fill="none" stroke="#111111" stroke-width="1.5"/>
+<g id="calendario" transform="translate(912,352) scale(0.9166666666666666)"><path d="M9,11H7v2h2v-2zM13,11h-2v2h2v-2zM17,11h-2v2h2v-2zM19,4h-1V2h-2v2H8V2H6v2H5c-1.11,0 -1.99,0.9 -1.99,2L3,20c0,1.1 0.89,2 2,2h14c1.1,0 2,-0.9 2,-2V6c0,-1.1 -0.9,-2 -2,-2zM19,20H5V9h14v11z" fill="#111111"/></g>
+<text x="944" y="370" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#8A8A8A" text-anchor="start">DD/MM/AAAA</text>
+</g>
+<g id="Campo Categoria">
+<text x="900" y="414" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="start">Categoria</text>
+<rect x="900" y="424" width="320" height="48" rx="10" fill="none" stroke="#111111" stroke-width="1.5"/>
+<text x="916" y="454" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#8A8A8A" text-anchor="start">Selecione</text>
+<g id="abrir" transform="translate(1188,436) scale(1.0)"><path d="M7,10l5,5 5,-5z" fill="#111111"/></g>
+</g>
+<g id="Prioridade">
+<text x="900" y="498" font-family="Inter, Roboto, Arial, sans-serif" font-size="15" font-weight="600" fill="#111111" text-anchor="start">Prioridade</text>
+<rect x="900" y="510" width="96" height="40" rx="8" fill="#111111" stroke="#111111" stroke-width="1.5"/>
+<text x="948" y="535" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Alta</text>
+<rect x="1012" y="510" width="96" height="40" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="1060" y="535" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="400" fill="#111111" text-anchor="middle">Média</text>
+<rect x="1124" y="510" width="96" height="40" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="1172" y="535" font-family="Inter, Roboto, Arial, sans-serif" font-size="14" font-weight="400" fill="#111111" text-anchor="middle">Baixa</text>
+</g>
+<g id="Botão Salvar">
+<rect x="900" y="590" width="320" height="50" rx="10" fill="#111111"/>
+<text x="1060.0" y="620" font-family="Inter, Roboto, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Salvar</text>
+</g>
+</g>
+</svg>
