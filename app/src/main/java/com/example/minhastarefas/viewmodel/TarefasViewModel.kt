@@ -18,6 +18,14 @@ class TarefasViewModel(application: Application) : AndroidViewModel(application)
 
     private val listaAtual: List<Tarefa> get() = _tarefas.value ?: emptyList()
 
+    // Listener do Firebase: atualiza a tela sempre que o banco muda
+    private val listenerFirebase = repositorio.ouvirMudancas { lista -> _tarefas.value = lista }
+
+    override fun onCleared() {
+        super.onCleared()
+        repositorio.pararDeOuvir(listenerFirebase)
+    }
+
     fun recarregar() {
         _tarefas.value = repositorio.carregar()
     }
